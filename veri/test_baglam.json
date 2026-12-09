@@ -1,0 +1,1 @@
+{"katmanlar": ["binalar", "yollar", "parseller", "okullar", "mahalle sınırları", "ağaçlar", "otobüs durakları"], "alanlar": {"binalar": ["kat_sayisi", "yapim_yili", "tur"], "okullar": ["ogrenci_sayisi", "tur", "ad"], "mahalle sınırları": ["nufus", "ad"], "parseller": ["alan", "ada", "parsel"]}}

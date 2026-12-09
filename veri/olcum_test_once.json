@@ -1,0 +1,70 @@
+{
+ "bolum": "test",
+ "n": 78,
+ "dogru": 63,
+ "guvenli_hata": 9,
+ "tehlikeli_hata": 6,
+ "tur": {
+  "goster": {
+   "dogru": 5,
+   "guvenli_hata": 1
+  },
+  "gizle": {
+   "dogru": 6
+  },
+  "yaklas": {
+   "guvenli_hata": 1,
+   "dogru": 4,
+   "tehlikeli_hata": 1
+  },
+  "yakinlastir": {
+   "dogru": 2,
+   "guvenli_hata": 1
+  },
+  "uzaklastir": {
+   "dogru": 2,
+   "guvenli_hata": 1
+  },
+  "tum_kapsam": {
+   "dogru": 2,
+   "guvenli_hata": 1
+  },
+  "renk": {
+   "dogru": 4,
+   "guvenli_hata": 2
+  },
+  "saydamlik": {
+   "dogru": 3
+  },
+  "etiket_ac": {
+   "dogru": 3
+  },
+  "etiket_kapat": {
+   "dogru": 2,
+   "tehlikeli_hata": 1
+  },
+  "sec": {
+   "dogru": 4,
+   "tehlikeli_hata": 1,
+   "guvenli_hata": 1
+  },
+  "secimi_kaldir": {
+   "dogru": 1,
+   "guvenli_hata": 1,
+   "tehlikeli_hata": 1
+  },
+  "tampon": {
+   "dogru": 6
+  },
+  "olcek": {
+   "tehlikeli_hata": 2,
+   "dogru": 1
+  },
+  "kaydet": {
+   "dogru": 6
+  },
+  "bilinmiyor": {
+   "dogru": 12
+  }
+ }
+}

@@ -1,0 +1,15 @@
+[general]
+name=Sesli Komut
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+description=Turkish voice and text commands for QGIS (layer visibility, zoom, colour, labels, selection, buffer, scale, export).
+about=Türkçe sesli ve yazılı harita komutları. Konuşma tanıma ayrı bir yerel süreçte (ses_hizmeti.py) çalışır, internet gerekmez. Komutlar QGIS içinde çözümlenir; anlaşılamayan komutta işlem yapılmaz, kullanıcıya sorulur.
+version=0.1.0
+author=Mehmet Veysel Delibaş
+email=
+category=Plugins
+experimental=True
+homepage=https://github.com/mveyseldelibas/qgis-sesli-komut
+repository=https://github.com/mveyseldelibas/qgis-sesli-komut
+tracker=https://github.com/mveyseldelibas/qgis-sesli-komut/issues
+tags=voice,speech,turkish,accessibility,commands

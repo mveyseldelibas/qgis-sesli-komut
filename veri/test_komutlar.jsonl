@@ -1,0 +1,157 @@
+{"cumle": "Binalar katmanını görünür yap.", "beklenen": {"eylem": "goster", "katman": "binalar"}, "tohum": 0}
+{"cumle": "Lütfen binalar katmanını görünür hale getirebilir misin?", "beklenen": {"eylem": "goster", "katman": "binalar"}, "tohum": 0}
+{"cumle": "Binaları göster.", "beklenen": {"eylem": "goster", "katman": "binalar"}, "tohum": 0}
+{"cumle": "Binalar katmanının görünürlüğünü aç.", "beklenen": {"eylem": "goster", "katman": "binalar"}, "tohum": 0}
+{"cumle": "Şu 1. sıradaki binalar katmanını aktifleştir.", "beklenen": {"eylem": "goster", "katman": "binalar"}, "tohum": 0}
+{"cumle": "Listemdeki birinci binalar katmanı görünür olsun.", "beklenen": {"eylem": "goster", "katman": "binalar"}, "tohum": 0}
+{"cumle": "Otobüs durakları katmanını aç.", "beklenen": {"eylem": "goster", "katman": "otobüs durakları"}, "tohum": 1}
+{"cumle": "Lütfen otobüs durakları katmanını görünür yapar mısın?", "beklenen": {"eylem": "goster", "katman": "otobüs durakları"}, "tohum": 1}
+{"cumle": "Otobüs duraklarını bir göstersene.", "beklenen": {"eylem": "goster", "katman": "otobüs durakları"}, "tohum": 1}
+{"cumle": "1. sıradaki otobüs durakları katmanını aktif et.", "beklenen": {"eylem": "goster", "katman": "otobüs durakları"}, "tohum": 1}
+{"cumle": "Birinci katman olan otobüs duraklarını ekranda göster.", "beklenen": {"eylem": "goster", "katman": "otobüs durakları"}, "tohum": 1}
+{"cumle": "Otobüs durakları katmanının görünürlüğünü getir.", "beklenen": {"eylem": "goster", "katman": "otobüs durakları"}, "tohum": 1}
+{"cumle": "Yolları gizle.", "beklenen": {"eylem": "gizle", "katman": "yollar"}, "tohum": 2}
+{"cumle": "Lütfen yollar katmanını görünmez yapar mısınız?", "beklenen": {"eylem": "gizle", "katman": "yollar"}, "tohum": 2}
+{"cumle": "Yollar katmanını kapat.", "beklenen": {"eylem": "gizle", "katman": "yollar"}, "tohum": 2}
+{"cumle": "Yollar katmanını gizlesene.", "beklenen": {"eylem": "gizle", "katman": "yollar"}, "tohum": 2}
+{"cumle": "1 numaralı yollar katmanını gizle.", "beklenen": {"eylem": "gizle", "katman": "yollar"}, "tohum": 2}
+{"cumle": "Birinci yollar katmanını kapat lütfen.", "beklenen": {"eylem": "gizle", "katman": "yollar"}, "tohum": 2}
+{"cumle": "Ağaçlar katmanını kapat.", "beklenen": {"eylem": "gizle", "katman": "ağaçlar"}, "tohum": 3}
+{"cumle": "Lütfen ağaçlar katmanını görünmez yapar mısın?", "beklenen": {"eylem": "gizle", "katman": "ağaçlar"}, "tohum": 3}
+{"cumle": "Ağaçlar'ı gizle.", "beklenen": {"eylem": "gizle", "katman": "ağaçlar"}, "tohum": 3}
+{"cumle": "Ekrandaki 1 numaralı ağaçlar katmanını kapat.", "beklenen": {"eylem": "gizle", "katman": "ağaçlar"}, "tohum": 3}
+{"cumle": "Şu birinci ağaçlar katmanını bir kapatıver.", "beklenen": {"eylem": "gizle", "katman": "ağaçlar"}, "tohum": 3}
+{"cumle": "Harita üzerindeki ağaçlar katmanının kapatılmasını rica ediyorum.", "beklenen": {"eylem": "gizle", "katman": "ağaçlar"}, "tohum": 3}
+{"cumle": "Mahalle sınırları katmanına yakınlaştır.", "beklenen": {"eylem": "yaklas", "katman": "mahalle sınırları"}, "tohum": 4}
+{"cumle": "Lütfen haritayı mahalle sınırları katmanına yaklaştırabilir misiniz?", "beklenen": {"eylem": "yaklas", "katman": "mahalle sınırları"}, "tohum": 4}
+{"cumle": "Mahalle sınırları katmanına zoom yap.", "beklenen": {"eylem": "yaklas", "katman": "mahalle sınırları"}, "tohum": 4}
+{"cumle": "Şu 1. sıradaki mahalle sınırları katmanına odaklan.", "beklenen": {"eylem": "yaklas", "katman": "mahalle sınırları"}, "tohum": 4}
+{"cumle": "Birinci mahalle sınırları katmanını ekranın ortasına getirip yakınlaş.", "beklenen": {"eylem": "yaklas", "katman": "mahalle sınırları"}, "tohum": 4}
+{"cumle": "Hemen mahalle sınırları katmanına git.", "beklenen": {"eylem": "yaklas", "katman": "mahalle sınırları"}, "tohum": 4}
+{"cumle": "Okullar katmanının kapsamına git.", "beklenen": {"eylem": "yaklas", "katman": "okullar"}, "tohum": 5}
+{"cumle": "Lütfen okullar katmanını ekrana sığdırır mısınız?", "beklenen": {"eylem": "yaklas", "katman": "okullar"}, "tohum": 5}
+{"cumle": "Okullara odaklan.", "beklenen": {"eylem": "yaklas", "katman": "okullar"}, "tohum": 5}
+{"cumle": "Haritadaki 1. katman olan okulların tamamını göster.", "beklenen": {"eylem": "yaklas", "katman": "okullar"}, "tohum": 5}
+{"cumle": "Okullar katmanının sınırlarına zum yap.", "beklenen": {"eylem": "yaklas", "katman": "okullar"}, "tohum": 5}
+{"cumle": "Birinci sıradaki okullar katmanının kapsama alanına git.", "beklenen": {"eylem": "yaklas", "katman": "okullar"}, "tohum": 5}
+{"cumle": "Haritayı 1 kademe yakınlaştır.", "beklenen": {"eylem": "yakinlastir"}, "tohum": 6}
+{"cumle": "Lütfen haritayı bir seviye daha yakınlaştırır mısın?", "beklenen": {"eylem": "yakinlastir"}, "tohum": 6}
+{"cumle": "Bir tık yakınlaş.", "beklenen": {"eylem": "yakinlastir"}, "tohum": 6}
+{"cumle": "Görünümü 1 basamak içeri al.", "beklenen": {"eylem": "yakinlastir"}, "tohum": 6}
+{"cumle": "Haritaya bir derece daha yaklaş.", "beklenen": {"eylem": "yakinlastir"}, "tohum": 6}
+{"cumle": "Şu anki ekranı 1 kademe yakınlaştır lütfen.", "beklenen": {"eylem": "yakinlastir"}, "tohum": 6}
+{"cumle": "Haritayı bir kademe uzaklaştır.", "beklenen": {"eylem": "uzaklastir"}, "tohum": 7}
+{"cumle": "1 seviye uzaklaş.", "beklenen": {"eylem": "uzaklastir"}, "tohum": 7}
+{"cumle": "Lütfen haritayı bir basamak geri çeker misin?", "beklenen": {"eylem": "uzaklastir"}, "tohum": 7}
+{"cumle": "Ekranı 1 tık uzaklaştır.", "beklenen": {"eylem": "uzaklastir"}, "tohum": 7}
+{"cumle": "Görünümü bir kademe daha uzaklaştırır mısın lütfen?", "beklenen": {"eylem": "uzaklastir"}, "tohum": 7}
+{"cumle": "Haritada 1 kademe geri git.", "beklenen": {"eylem": "uzaklastir"}, "tohum": 7}
+{"cumle": "Tüm katmanlara odaklan.", "beklenen": {"eylem": "tum_kapsam"}, "tohum": 8}
+{"cumle": "Lütfen bütün katmanlar ekranda görünecek şekilde haritayı ayarlar mısınız?", "beklenen": {"eylem": "tum_kapsam"}, "tohum": 8}
+{"cumle": "Ekrana şu 12 katmanın tamamını sığdır.", "beklenen": {"eylem": "tum_kapsam"}, "tohum": 8}
+{"cumle": "Mevcut altı katmanı da kapsayacak şekilde görünümü güncelle.", "beklenen": {"eylem": "tum_kapsam"}, "tohum": 8}
+{"cumle": "Haritada bütün katmanları göreyim.", "beklenen": {"eylem": "tum_kapsam"}, "tohum": 8}
+{"cumle": "Kapsama alanını tüm katmanları gösterecek biçimde yeniden düzenler misin?", "beklenen": {"eylem": "tum_kapsam"}, "tohum": 8}
+{"cumle": "Binalar katmanının rengini kırmızı yap.", "beklenen": {"eylem": "renk", "katman": "binalar", "renk": "#e31a1c"}, "tohum": 9}
+{"cumle": "Lütfen binaların rengini kırmızıya çevirir misin?", "beklenen": {"eylem": "renk", "katman": "binalar", "renk": "#e31a1c"}, "tohum": 9}
+{"cumle": "Binaları kırmızı yap.", "beklenen": {"eylem": "renk", "katman": "binalar", "renk": "#e31a1c"}, "tohum": 9}
+{"cumle": "Şu 1 numaralı binalar katmanının rengini kırmızıyla değiştir.", "beklenen": {"eylem": "renk", "katman": "binalar", "renk": "#e31a1c"}, "tohum": 9}
+{"cumle": "Birinci katman olan binalar kısmını kırmızı renk yap.", "beklenen": {"eylem": "renk", "katman": "binalar", "renk": "#e31a1c"}, "tohum": 9}
+{"cumle": "Binalar katmanının rengini kırmızı olarak ayarla lütfen.", "beklenen": {"eylem": "renk", "katman": "binalar", "renk": "#e31a1c"}, "tohum": 9}
+{"cumle": "parseller katmanını yeşil yap", "beklenen": {"eylem": "renk", "katman": "parseller", "renk": "#33a02c"}, "tohum": 10}
+{"cumle": "Lütfen parseller katmanının rengini yeşile dönüştürünüz", "beklenen": {"eylem": "renk", "katman": "parseller", "renk": "#33a02c"}, "tohum": 10}
+{"cumle": "parsellere yeşil renk ver", "beklenen": {"eylem": "renk", "katman": "parseller", "renk": "#33a02c"}, "tohum": 10}
+{"cumle": "Haritadaki şu 1 tane parseller katmanını yeşil renkle göster", "beklenen": {"eylem": "renk", "katman": "parseller", "renk": "#33a02c"}, "tohum": 10}
+{"cumle": "parseller katmanını yeşil renkte görüntülemeni istiyorum", "beklenen": {"eylem": "renk", "katman": "parseller", "renk": "#33a02c"}, "tohum": 10}
+{"cumle": "Bir adet parseller katmanını yeşil yap", "beklenen": {"eylem": "renk", "katman": "parseller", "renk": "#33a02c"}, "tohum": 10}
+{"cumle": "Ağaçlar katmanını %50 saydam yap.", "beklenen": {"eylem": "saydamlik", "katman": "ağaçlar", "saydamlik": 50}, "tohum": 11}
+{"cumle": "Lütfen ağaçlar katmanının saydamlığını yüzde elli olarak ayarlar mısın?", "beklenen": {"eylem": "saydamlik", "katman": "ağaçlar", "saydamlik": 50}, "tohum": 11}
+{"cumle": "Ağaçları %50 saydamlaştır.", "beklenen": {"eylem": "saydamlik", "katman": "ağaçlar", "saydamlik": 50}, "tohum": 11}
+{"cumle": "Şu ağaçlar katmanı yüzde elli saydam olsun.", "beklenen": {"eylem": "saydamlik", "katman": "ağaçlar", "saydamlik": 50}, "tohum": 11}
+{"cumle": "Ağaçlar katmanını yüzde 50 saydam hale getir.", "beklenen": {"eylem": "saydamlik", "katman": "ağaçlar", "saydamlik": 50}, "tohum": 11}
+{"cumle": "Ağaçlar katmanının saydamlık değerini %50 yapabilir misin?", "beklenen": {"eylem": "saydamlik", "katman": "ağaçlar", "saydamlik": 50}, "tohum": 11}
+{"cumle": "Okullar katmanında ad alanını etiket olarak göster.", "beklenen": {"eylem": "etiket_ac", "katman": "okullar", "alan": "ad"}, "tohum": 12}
+{"cumle": "Şu okullar katmanının ad bilgisini etiketler misin?", "beklenen": {"eylem": "etiket_ac", "katman": "okullar", "alan": "ad"}, "tohum": 12}
+{"cumle": "Lütfen okullar katmanı içindeki ad sütununa göre etiketlemeyi aç.", "beklenen": {"eylem": "etiket_ac", "katman": "okullar", "alan": "ad"}, "tohum": 12}
+{"cumle": "Okullar'ı ad alanı ile etiketle.", "beklenen": {"eylem": "etiket_ac", "katman": "okullar", "alan": "ad"}, "tohum": 12}
+{"cumle": "Okullar katmanında yer alan adların etiketlerini aktif et.", "beklenen": {"eylem": "etiket_ac", "katman": "okullar", "alan": "ad"}, "tohum": 12}
+{"cumle": "Ad alanını kullanarak okullar katmanını etiketle.", "beklenen": {"eylem": "etiket_ac", "katman": "okullar", "alan": "ad"}, "tohum": 12}
+{"cumle": "Mahalle sınırları katmanının etiketlerini kapat.", "beklenen": {"eylem": "etiket_kapat", "katman": "mahalle sınırları"}, "tohum": 13}
+{"cumle": "Lütfen mahalle sınırları katmanındaki etiketleri gizler misiniz?", "beklenen": {"eylem": "etiket_kapat", "katman": "mahalle sınırları"}, "tohum": 13}
+{"cumle": "Mahalle sınırlarının etiketlerini kapat.", "beklenen": {"eylem": "etiket_kapat", "katman": "mahalle sınırları"}, "tohum": 13}
+{"cumle": "1. sıradaki mahalle sınırları katmanının etiketlerini devre dışı bırak.", "beklenen": {"eylem": "etiket_kapat", "katman": "mahalle sınırları"}, "tohum": 13}
+{"cumle": "Birinci sıradaki mahalle sınırları katmanının etiketlerini kapatıver.", "beklenen": {"eylem": "etiket_kapat", "katman": "mahalle sınırları"}, "tohum": 13}
+{"cumle": "Mahalle sınırları katmanına ait olan tüm etiketlerin görünürlüğünü tamamen kapat.", "beklenen": {"eylem": "etiket_kapat", "katman": "mahalle sınırları"}, "tohum": 13}
+{"cumle": "Binalar katmanında kat sayısı 5'ten büyük olanları seç.", "beklenen": {"eylem": "sec", "katman": "binalar", "alan": "kat_sayisi", "islec": ">", "deger": 5.0}, "tohum": 14}
+{"cumle": "Lütfen binalar katmanında kat sayısı beşten fazla olan binaları seçer misiniz?", "beklenen": {"eylem": "sec", "katman": "binalar", "alan": "kat_sayisi", "islec": ">", "deger": 5.0}, "tohum": 14}
+{"cumle": "Binalardan kat sayısı 5'ten büyük olanları seç.", "beklenen": {"eylem": "sec", "katman": "binalar", "alan": "kat_sayisi", "islec": ">", "deger": 5.0}, "tohum": 14}
+{"cumle": "Binalar katmanında kat sayısı beşten büyük olan kayıtları işaretle.", "beklenen": {"eylem": "sec", "katman": "binalar", "alan": "kat_sayisi", "islec": ">", "deger": 5.0}, "tohum": 14}
+{"cumle": "Şu binalar katmanındakilerden kat sayısı 5'in üzerinde olanları seçer misin?", "beklenen": {"eylem": "sec", "katman": "binalar", "alan": "kat_sayisi", "islec": ">", "deger": 5.0}, "tohum": 14}
+{"cumle": "Binalar katmanı içerisinde kat sayısı beşten büyük binaların seçimini yap.", "beklenen": {"eylem": "sec", "katman": "binalar", "alan": "kat_sayisi", "islec": ">", "deger": 5.0}, "tohum": 14}
+{"cumle": "Mahalle sınırları katmanında nüfusu 20 binin altında olanları seç.", "beklenen": {"eylem": "sec", "katman": "mahalle sınırları", "alan": "nufus", "islec": "<", "deger": 20000.0}, "tohum": 15}
+{"cumle": "Lütfen mahalle sınırları katmanından nüfusu yirmi binden az olan mahalleleri seçer misin?", "beklenen": {"eylem": "sec", "katman": "mahalle sınırları", "alan": "nufus", "islec": "<", "deger": 20000.0}, "tohum": 15}
+{"cumle": "Nüfusu 20.000'den düşük olan mahalleleri mahalle sınırları katmanında işaretle.", "beklenen": {"eylem": "sec", "katman": "mahalle sınırları", "alan": "nufus", "islec": "<", "deger": 20000.0}, "tohum": 15}
+{"cumle": "Mahalle sınırları'nda nüfusu yirmi bin altı olanlar seçilsin.", "beklenen": {"eylem": "sec", "katman": "mahalle sınırları", "alan": "nufus", "islec": "<", "deger": 20000.0}, "tohum": 15}
+{"cumle": "Şu mahalle sınırları katmanına bak ve nüfusu 20 binden az olan her şeyi seç.", "beklenen": {"eylem": "sec", "katman": "mahalle sınırları", "alan": "nufus", "islec": "<", "deger": 20000.0}, "tohum": 15}
+{"cumle": "Mahalle sınırları katmanı içerisinde nüfus değeri 20.000'den küçük olanları belirle.", "beklenen": {"eylem": "sec", "katman": "mahalle sınırları", "alan": "nufus", "islec": "<", "deger": 20000.0}, "tohum": 15}
+{"cumle": "Seçimi temizle.", "beklenen": {"eylem": "secimi_kaldir"}, "tohum": 17}
+{"cumle": "Lütfen mevcut seçimi iptal eder misin?", "beklenen": {"eylem": "secimi_kaldir"}, "tohum": 17}
+{"cumle": "Yollar katmanındaki şu 3 seçimi hemen kaldır.", "beklenen": {"eylem": "secimi_kaldir"}, "tohum": 17}
+{"cumle": "Haritada seçili olan her şeyi temizle bakalım.", "beklenen": {"eylem": "secimi_kaldir"}, "tohum": 17}
+{"cumle": "On iki tane seçili öge var, hepsinin seçimini kaldır.", "beklenen": {"eylem": "secimi_kaldir"}, "tohum": 17}
+{"cumle": "Parseller katmanı üzerinden yapılan seçimin temizlenmesini istiyorum.", "beklenen": {"eylem": "secimi_kaldir"}, "tohum": 17}
+{"cumle": "Okullara 500 metre tampon bölge yap.", "beklenen": {"eylem": "tampon", "katman": "okullar", "mesafe_m": 500.0}, "tohum": 18}
+{"cumle": "Lütfen okullar katmanının çevresinde beş yüz metrelik bir tampon alan oluşturur musun?", "beklenen": {"eylem": "tampon", "katman": "okullar", "mesafe_m": 500.0}, "tohum": 18}
+{"cumle": "Okulların etrafına 500 metrelik tampon bölge çiz.", "beklenen": {"eylem": "tampon", "katman": "okullar", "mesafe_m": 500.0}, "tohum": 18}
+{"cumle": "Beş yüz metre mesafe ile okullar çevresini tamponla.", "beklenen": {"eylem": "tampon", "katman": "okullar", "mesafe_m": 500.0}, "tohum": 18}
+{"cumle": "Sistem, okullar için 500 metre tampon bölge işlemi başlat.", "beklenen": {"eylem": "tampon", "katman": "okullar", "mesafe_m": 500.0}, "tohum": 18}
+{"cumle": "Okulları baz alarak beş yüz metrelik bir tampon bölge oluştur.", "beklenen": {"eylem": "tampon", "katman": "okullar", "mesafe_m": 500.0}, "tohum": 18}
+{"cumle": "Otobüs duraklarına 1 km tampon yap.", "beklenen": {"eylem": "tampon", "katman": "otobüs durakları", "mesafe_m": 1000.0}, "tohum": 19}
+{"cumle": "Lütfen otobüs duraklarının etrafında bir kilometrelik tampon bölge oluşturur musun?", "beklenen": {"eylem": "tampon", "katman": "otobüs durakları", "mesafe_m": 1000.0}, "tohum": 19}
+{"cumle": "Otobüs durakları için 1 kilometrelik tampon oluştur.", "beklenen": {"eylem": "tampon", "katman": "otobüs durakları", "mesafe_m": 1000.0}, "tohum": 19}
+{"cumle": "Otobüs duraklarının çevresine bir km tampon ekle.", "beklenen": {"eylem": "tampon", "katman": "otobüs durakları", "mesafe_m": 1000.0}, "tohum": 19}
+{"cumle": "Bana otobüs duraklarından itibaren 1 kilometrelik bir tampon alanı çıkar.", "beklenen": {"eylem": "tampon", "katman": "otobüs durakları", "mesafe_m": 1000.0}, "tohum": 19}
+{"cumle": "Otobüs durakları katmanına bir kilometrelik tampon uygula.", "beklenen": {"eylem": "tampon", "katman": "otobüs durakları", "mesafe_m": 1000.0}, "tohum": 19}
+{"cumle": "Harita ölçeğini 1/5000 yap.", "beklenen": {"eylem": "olcek", "olcek": 5000}, "tohum": 20}
+{"cumle": "Lütfen ölçeği bir bölü beş bin olarak ayarlar mısın?", "beklenen": {"eylem": "olcek", "olcek": 5000}, "tohum": 20}
+{"cumle": "Ölçeği 1/5000'e getir.", "beklenen": {"eylem": "olcek", "olcek": 5000}, "tohum": 20}
+{"cumle": "Ekrandaki harita ölçeğini beş bine ayarla.", "beklenen": {"eylem": "olcek", "olcek": 5000}, "tohum": 20}
+{"cumle": "Şu anki ölçek değerini bir bölü 5000 yap.", "beklenen": {"eylem": "olcek", "olcek": 5000}, "tohum": 20}
+{"cumle": "Ölçek bir bölü beş bin olsun.", "beklenen": {"eylem": "olcek", "olcek": 5000}, "tohum": 20}
+{"cumle": "Haritayı PNG olarak kaydet.", "beklenen": {"eylem": "kaydet", "bicim": "png"}, "tohum": 21}
+{"cumle": "Lütfen şu anki görünümü bir adet PNG dosyası şeklinde dışarı aktarır mısın?", "beklenen": {"eylem": "kaydet", "bicim": "png"}, "tohum": 21}
+{"cumle": "Ekranı 1 tane PNG resmi olarak kaydet.", "beklenen": {"eylem": "kaydet", "bicim": "png"}, "tohum": 21}
+{"cumle": "Çalışmayı PNG formatında kaydediniz.", "beklenen": {"eylem": "kaydet", "bicim": "png"}, "tohum": 21}
+{"cumle": "Hadi şunun PNG halini alıver.", "beklenen": {"eylem": "kaydet", "bicim": "png"}, "tohum": 21}
+{"cumle": "Mevcut harita düzenini hızlıca tek bir PNG resmine dönüştürüp sakla.", "beklenen": {"eylem": "kaydet", "bicim": "png"}, "tohum": 21}
+{"cumle": "Lütfen haritayı PDF olarak dışa aktar.", "beklenen": {"eylem": "kaydet", "bicim": "pdf"}, "tohum": 22}
+{"cumle": "Haritayı PDF yap.", "beklenen": {"eylem": "kaydet", "bicim": "pdf"}, "tohum": 22}
+{"cumle": "Şu anki görünümü 1 adet PDF dosyasına dönüştür.", "beklenen": {"eylem": "kaydet", "bicim": "pdf"}, "tohum": 22}
+{"cumle": "Çalışma alanını pdf olarak kaydedip çıkartır mısın?", "beklenen": {"eylem": "kaydet", "bicim": "pdf"}, "tohum": 22}
+{"cumle": "Bana buradan bir PDF çıktısı verir misin?", "beklenen": {"eylem": "kaydet", "bicim": "pdf"}, "tohum": 22}
+{"cumle": "PDF dışa aktarımı başlat.", "beklenen": {"eylem": "kaydet", "bicim": "pdf"}, "tohum": 22}
+{"cumle": "Şu kısmı biraz düzelt.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Nereye bakıyorduk biz?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Burada bir gariplik var.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Onu şöyle bir kaydır.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Hepsini tek seferde temizle.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Orayı biraz netleştir.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Bu veri neden burada değil?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "İki farklı dosyayı birleştir.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Yeni bir alan çizmek istiyorum.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Verileri başka bir formata dönüştür.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "En kısa yolu hesapla.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Koordinatları otomatik merkezle.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Katmanlar arasında ilişki kur.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Raster analizi yap.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Topolojik hataları gider.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Merhaba, bana yardımcı olabilir misin?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Dışarıda yağmur yağıyor mu?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Yarınki toplantı saat kaçtaydı?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Canım çok sıkıldı.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Sen kimsin?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Bilgisayar çok ısındı.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Harika görünüyorsun!", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Acil bir durum var.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Arka plandaki müziği kapat.", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
+{"cumle": "Öğleden sonra ne yapacağız?", "beklenen": {"eylem": "bilinmiyor"}, "tohum": -1}
